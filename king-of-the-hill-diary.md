@@ -6,3 +6,4 @@
 ***
 #  January 12th 2019<p/>
 
+![use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/UseCaseDiagram1.png?raw=true)
