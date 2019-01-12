@@ -3,6 +3,5 @@
 20.12.18 - Alpha report submission<br/>
 7.1.19 - meeting with Rut to Have a discussion about the alpha Report And tasks to be done before submitting<p/>
 
-#
 ***
- January 12th 2019<br/>
+#  January 12th 2019<br/>
