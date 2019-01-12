@@ -1,0 +1,5 @@
+28.9.18 - First meeting with Guy Himes - project entrepreneur
+29.11.18 - First meeting with Rut Burnshtyn - project instructor
+20.12.18 - Alpha report submission
+7.1.19 - meeting with Rut to Have a discussion about the alpha Report And tasks to be done before submitting
+
