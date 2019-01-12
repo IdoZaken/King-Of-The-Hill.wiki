@@ -6,4 +6,3 @@
 ***
 #  January 12th 2019<p/>
 
-![](King-Of-The-Hill/Pictures/UseCaseDiagram1.png)
