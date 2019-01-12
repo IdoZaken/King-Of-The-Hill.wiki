@@ -5,5 +5,5 @@
 
 ***
 #  January 12th 2019<p/>
-![use case](         King-Of-The-Hill/Pictures/UseCaseDiagram1.png       )
-![](Pictures/UseCaseDiagram1.png)
+
+![](King-Of-The-Hill/Pictures/UseCaseDiagram1.png)
