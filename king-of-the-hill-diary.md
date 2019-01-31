@@ -9,5 +9,5 @@
 ![use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/UseCaseDiagram1.png?raw=true)
 ***
 # January 31st 2019 <p/>
-
+screenshot of the first edition of the login screen
 ![use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/login%20screenshot.png?raw=true)
