@@ -10,11 +10,11 @@
 ***
 # January 31st 2019 <p/>
 screenshot of the first edition of the login screen
-![use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/login%20screenshot.png?raw=true)
+![temp login screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/login%20screenshot.png?raw=true)
 ***
 # 12-2-19 </p>
 new use case diagram
-![use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/UseCaseDiagramKOTH.jpg?raw=true)
+![new use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/UseCaseDiagramKOTH.jpg?raw=true)
 </p>
 activity diagram
-![use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.jpg?raw=true)
+![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.jpg?raw=true)
