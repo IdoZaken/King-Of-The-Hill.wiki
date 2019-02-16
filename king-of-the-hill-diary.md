@@ -18,3 +18,5 @@ new use case diagram
 </p>
 activity diagram
 ![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.jpg?raw=true)
+</p>
+![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.jpg?raw=true)
