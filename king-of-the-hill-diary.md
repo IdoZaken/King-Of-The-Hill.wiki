@@ -16,7 +16,5 @@ screenshot of the first edition of the login screen
 new use case diagram
 ![new use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/UseCaseDiagramKOTH.jpg?raw=true)
 </p>
-activity diagram
-![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.jpg?raw=true)
-</p>
-![](         King-Of-The-Hill/Pictures/‏‏צילום מסך%20(3).png       )
+activity diagram,</br>
+![activity diagram](King-Of-The-Hill/Pictures/ActivityDiagramKOTH.jpg)
