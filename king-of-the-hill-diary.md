@@ -17,5 +17,5 @@ new use case diagram
 ![new use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/UseCaseDiagramKOTH.jpg?raw=true)
 </p>
 activity diagram,</br>
-![](         King-Of-The-Hill/Pictures/login%20screenshot.png       )
+
 
