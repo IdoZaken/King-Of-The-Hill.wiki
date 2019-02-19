@@ -19,4 +19,4 @@ new use case diagram
 activity diagram
 ![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.jpg?raw=true)
 </p>
-![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.jpg?raw=true)
+![](         King-Of-The-Hill/Pictures/‏‏צילום מסך%20(3).png       )
