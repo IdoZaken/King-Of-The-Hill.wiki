@@ -16,14 +16,25 @@ screenshot of the first edition of the login screen
 new use case diagram
 ![new use case diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/UseCaseDiagramKOTH.jpg?raw=true)
 </p>
-activity diagram,</br>
+activity diagram</p>
+![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.png)
 ***
-#27-3-19
-update project code
-***
-#27-4-19
-update code
-added Authenticate with mail and Password
-admin screen
-option to add leagues and teams to data base...
 
+#27-3-19<p/>
+update project code<p/>
+
+***
+
+#27-4-19<p/>
+update code<br/>
+added Authenticate with mail and Password<br/>
+admin screen<br/>
+option to add leagues and teams to data base...<p/>
+
+***
+#22-5-19<p/>
+update code<br/>
+![current login screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/login.png)
+You can only login with email and password at this time<p/>
+![register screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/register.png)
+You can only register with email and password at this time<p/>
