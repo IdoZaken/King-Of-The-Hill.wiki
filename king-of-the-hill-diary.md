@@ -18,23 +18,59 @@ new use case diagram
 </p>
 activity diagram</p>
 ![activity diagram](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/ActivityDiagramKOTH.png)
+
 ***
 
-#27-3-19<p/>
+# 27-3-19<p/>
 update project code<p/>
 
 ***
 
-#27-4-19<p/>
+# 27-4-19<p/>
 update code<br/>
 added Authenticate with mail and Password<br/>
 admin screen<br/>
 option to add leagues and teams to data base...<p/>
 
 ***
-#22-5-19<p/>
+
+# 22-5-19<p/>
+
 update code<br/>
-![current login screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/login.png)
-You can only login with email and password at this time<p/>
-![register screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/register.png)
-You can only register with email and password at this time<p/>
+
+### login screen<br/>
+![current login screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/login.png)<br/>
+You can only login with email and password at this time<br/>
+
+### register screen<br/>
+![register screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/register.png)<br/>
+You can only register with email and password at this time<br/>
+
+### authentication data base<br/>
+![authentication data base](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/DBauthentication.png)<br/>
+we can see and manage here all user that signed in <br/>
+
+### home screen<br/>
+![home screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/home.png)<br/>
+we can navigate from home screen to every other screen of the app and we can also logout<br/>
+
+### admin screen<br/>
+![admin screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/admin1.png)<br/>
+we can add and delete new leagues and teams, every new Creation saved to data base and delete from there if deleted<br/>
+
+### leagues and teams data base<br/>
+![leagues and teams data base](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/DB2.png)<br/>
+
+### leagues screen
+![leagues screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/leagues.png)<br/>
+show us list of leagues from DB that have games that the user can guess there outcome. after clicking the chosen league we get list of games<br/>
+
+### games list screen<br/>
+![games list](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/games.png)<br/>
+show us the list of games from DB<br/>
+
+### games data base<br/>
+![games db](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/DB1.png)<br/>
+for now we can create games just from db and not from front end<br/>
+
+
