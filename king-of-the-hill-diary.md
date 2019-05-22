@@ -73,4 +73,6 @@ show us the list of games from DB<br/>
 ![games db](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/DB1.png)<br/>
 for now we can create games just from db and not from front end<br/>
 
-
+### setting screen<br/>
+![setting screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/setting.png)<br/>
+when we go to setting screen it puts user's data on screen from DB. user can change data and save it to DB<br/>
