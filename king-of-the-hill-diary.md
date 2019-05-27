@@ -76,3 +76,24 @@ for now we can create games just from db and not from front end<br/>
 ### setting screen<br/>
 ![setting screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/setting.png)<br/>
 when we go to setting screen it puts user's data on screen from DB. user can change data and save it to DB<br/>
+<p/>
+
+***
+# 27-5-19 <p/>
+code update<br/>
+now we can create hill and invite friends to our hill<br/>
+user can see his hills and invitations to other hills and to accept or ignore from invitation<br/>
+all hills and invitations are updated at user DB and deleted if needed to<br>
+
+### my hills screen<br/>
+![my hills screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/hillsScreen.png)<br/>
+bring from user's DB his private hills and show them to user<br/>
+
+### create hill screen<br/>
+![create hill screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/createScreen.png)<br/>
+create hill in user DB and send invitations to friends that user want them to play with him in this hill<br/>
+
+### invitations screen<br/>
+![invitations screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/invitationScreen.png)<br/>
+show to user invitations to hills that he got from friends and he can "accept"(add the user to this hill)
+or "ignore" (delete the invitation)
