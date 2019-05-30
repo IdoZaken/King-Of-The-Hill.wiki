@@ -96,4 +96,10 @@ create hill in user DB and send invitations to friends that user want them to pl
 ### invitations screen<br/>
 ![invitations screen](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/invitationScreen.png)<br/>
 show to user invitations to hills that he got from friends and he can "accept"(add the user to this hill)
-or "ignore" (delete the invitation)
+or "ignore" (delete the invitation)<br/>
+
+***
+# 30.5.19 <p/>
+### admin screen add new games and rounds<br/>
+![add round](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/adminAddRound.png)<br/>
+now we can add games and rounds to DB through admin screen<br/>
