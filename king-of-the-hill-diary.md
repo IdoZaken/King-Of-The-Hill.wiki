@@ -103,3 +103,17 @@ or "ignore" (delete the invitation)<br/>
 ### admin screen add new games and rounds<br/>
 ![add round](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/adminAddRound.png)<br/>
 now we can add games and rounds to DB through admin screen<br/>
+
+***
+# 13.8.19 <p/>
+### admin screen update scores of all games in round<br/>
+![update games scores](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/roundGames.png)<br/>
+show all games in round and can change scores and save the update on DB<br/>
+
+### game form screen<br/>
+![one game form](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/oneGameForm.png)<br/>
+user submit his score guess for this game and save it on DB<br/>
+
+### forms DB for specific game<br/>
+![forms DB](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/formDB.png)<br/>
+DB of the forms for specific game with user's guess<br/>
