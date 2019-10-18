@@ -118,3 +118,12 @@ user submit his score guess for this game and save it on DB<br/>
 ![forms DB](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/formDB.png)<br/>
 DB of the forms for specific game with user's guess<br/>
 
+***
+# 18.10.19 <p/>
+### specific hill screen<br/>
+![update games scores](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/specificHill.png)<br/>
+show first 3 players in this hill and user rank<br/>
+
+### specific hill management<br/>
+![one game form](https://github.com/IdoZaken/King-Of-The-Hill/blob/master/Pictures/manageHill.png)<br/>
+mange hill: user can delete users from hill or invite new users or to close this hill<br/>
